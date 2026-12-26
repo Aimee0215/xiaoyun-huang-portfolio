@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aimee0215.github.io/xiaoyun-huang-portfolio/sitemap.xml

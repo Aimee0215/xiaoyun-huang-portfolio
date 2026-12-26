@@ -1,6 +1,6 @@
 pass
 
-# Site check — 2026-12-26 14:31 UTC
+# Site check — 2026-12-26 14:49 UTC
 
 Command: python scripts/validate.py (bundled Python runtime, UTF-8).
 
@@ -18,8 +18,7 @@ Command: python scripts/validate.py (bundled Python runtime, UTF-8).
 ## Evidence
 - privacy deny-list file ../.privacy-deny.txt not found (normal in CI): value-based scans skipped, generic scans still ran
 - data: 3 degrees, 3 roles, 6 talks, 4 publication records (2 on site)
-- site_url is empty: canonical, og:url, og:image and sitemap are intentionally omitted until the deployment URL is set
-- index.html: 29 ids, 35 anchors, 7 linked resources, 1286 visible words
+- index.html: 29 ids, 35 anchors, 8 linked resources, 1286 visible words
 - CV PDF: 2 pages, 303,911 bytes, text and privacy checked with pypdf
 - thesis link: external https://e.pcloud.link/publink/show?code=XZsBm57ZFvfnLnTSXsBjoVGcluNHYQgROSCkuiXvYaMvqUTe9zwS (opens in a new tab, not hosted in the repository)
 
