@@ -1,0 +1,81 @@
+{
+  "name": "Xiaoyun Huang",
+  "title": "PhD, Digital Linguistics",
+  "tagline": "English Linguistics · Corpus Linguistics · Cognitive Linguistics",
+  "location": "Darmstadt, Germany",
+  "email": "xiaoyunh637@gmail.com",
+  "profiles": {
+    "orcid": {
+      "id": "0000-0002-2079-7219",
+      "url": "https://orcid.org/0000-0002-2079-7219"
+    },
+    "linkedin": {
+      "label": "in/xiaoyun-huang-a13a34338",
+      "url": "https://www.linkedin.com/in/xiaoyun-huang-a13a34338/"
+    }
+  },
+  "site_url": "",
+  "cv_url": "downloads/xiaoyun-huang-cv.pdf",
+  "thesis_url": "https://e.pcloud.link/publink/show?code=XZsBm57ZFvfnLnTSXsBjoVGcluNHYQgROSCkuiXvYaMvqUTe9zwS",
+  "seo": {
+    "title": "Xiaoyun Huang — Digital Linguistics, Corpus & Cognitive Linguistics",
+    "description": "I am a digital linguist working on metaphor, multimodal discourse and corpus-based analysis. PhD, TU Darmstadt. Explore my research, publications, talks and CV."
+  },
+  "hero": {
+    "eyebrow": "Digital Linguistics · Darmstadt, Germany",
+    "role": "PhD in Digital Linguistics · Corpus & Cognitive Linguistics · Multimodal Discourse",
+    "intro": "I am a digital linguist working on metaphor and discourse across language and image, combining corpus methods, multimodal annotation and LLM-assisted analysis. I completed my PhD at the Technical University of Darmstadt in September 2026."
+  },
+  "about": [
+    "My research brings corpus linguistics and cognitive linguistics together. I completed my PhD in Digital Linguistics at the Technical University of Darmstadt in September 2026 with a dissertation on metaphors in COVID-19 political cartoons, analysing U.S. and German media discourse through a critical corpus approach.",
+    "My research interests centre on usage-based and corpus-based approaches to metaphor, conceptual metaphor and blending, multimodal discourse analysis, multimodal annotation scheme design, and LLM-assisted corpus annotation. Alongside research, I have designed and delivered seminars in cognitive linguistics, discourse studies and multimodal analysis, and mentored master's students working with news and social-media data.",
+    "My path to digital linguistics began with a B.A. in Translation Studies at East China Jiaotong University and an M.A. in Foreign Literature and Languages at Beijing Jiaotong University. I have also worked as an academic translator (Chinese–English, Chinese–French) and as a research secretary at Beijing Jiaotong University."
+  ],
+  "research_interests": [
+    "Usage-based & corpus-based approaches to metaphor",
+    "Multimodal discourse analysis",
+    "Conceptual metaphor & blending",
+    "Multimodal annotation scheme design",
+    "LLM-assisted corpus annotation"
+  ],
+  "research_themes": [
+    {
+      "title": "Metaphor in discourse",
+      "text": "Usage-based and corpus-based approaches to metaphor, including conceptual metaphor and blending."
+    },
+    {
+      "title": "Multimodal discourse analysis",
+      "text": "Analysing how meaning is made across language and image, from political cartoons to documentary film."
+    },
+    {
+      "title": "Annotation & corpus methods",
+      "text": "Designing multimodal annotation schemes and applying descriptive and inferential statistics to annotated discourse data."
+    },
+    {
+      "title": "LLM-assisted annotation",
+      "text": "Exploring open-source LLMs for automated annotation, with prompt engineering in few-shot and chain-of-thought settings."
+    }
+  ],
+  "dissertation": {
+    "publication_id": "covid-cartoons-2026",
+    "eyebrow": "Doctoral dissertation · TU Darmstadt · 2026",
+    "note": "My dissertation offers a critical corpus analysis of metaphors in U.S. and German political cartoons about COVID-19.",
+    "tags": [
+      "Metaphor",
+      "Political cartoons",
+      "Critical corpus analysis",
+      "U.S. & German media discourse"
+    ],
+    "status": "Completed September 2026"
+  },
+  "beyond": {
+    "label": "Beyond research",
+    "text": "Outside the office:",
+    "items": [
+      "Cooking",
+      "Hiking",
+      "Traditional Chinese martial arts (Tai Chi, Zhan Zhuang)"
+    ]
+  },
+  "updated": "December 2026"
+}

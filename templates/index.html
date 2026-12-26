@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{PAGE_TITLE}}</title>
+  <meta name="description" content="{{PAGE_DESCRIPTION}}">
+  <meta name="author" content="Xiaoyun Huang">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F1E8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  {{META_BLOCK}}
+  <script>
+    (function () {
+      var doc = document.documentElement;
+      try {
+        var stored = localStorage.getItem('xh-theme');
+        var theme = stored === 'dark' || stored === 'light' ? stored : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        doc.setAttribute('data-theme', theme);
+      } catch (e) { /* keep the light default */ }
+    })();
+  </script>
+  {{JSONLD}}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+{{HEADER}}  <main id="main">
+{{HERO}}{{ABOUT}}{{RESEARCH}}{{PUBLICATIONS}}{{TALKS}}{{EXPERIENCE}}{{EDUCATION}}{{SKILLS}}{{TRAINING}}{{CONTACT}}  </main>
+{{FOOTER}}  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

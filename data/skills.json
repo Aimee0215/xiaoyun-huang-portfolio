@@ -1,0 +1,78 @@
+{
+  "groups": [
+    {
+      "id": "computational",
+      "title": "Computational methods",
+      "items": [
+        {
+          "name": "Python",
+          "detail": "Data processing, visualization, web scraping, API pipelines"
+        },
+        {
+          "name": "R",
+          "detail": "Corpus data and statistical analysis"
+        },
+        {
+          "name": "SQL",
+          "detail": "Data querying and modelling"
+        },
+        {
+          "name": "LLM-assisted annotation",
+          "detail": "Prompt engineering (few-shot / chain-of-thought)"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research & teaching",
+      "items": [
+        {
+          "name": "Multimodal annotation scheme design",
+          "detail": null
+        },
+        {
+          "name": "Corpus and discourse analysis",
+          "detail": null
+        },
+        {
+          "name": "Descriptive and inferential statistics",
+          "detail": null
+        },
+        {
+          "name": "Seminar design and teaching",
+          "detail": null
+        },
+        {
+          "name": "Master's student mentorship",
+          "detail": null
+        },
+        {
+          "name": "Academic translation and proofreading",
+          "detail": "Chinese–English, Chinese–French"
+        }
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "Chinese",
+      "level": "Native",
+      "note": null
+    },
+    {
+      "name": "English",
+      "level": "C1",
+      "note": "Full academic proficiency"
+    },
+    {
+      "name": "German",
+      "level": "B2",
+      "note": null
+    },
+    {
+      "name": "French",
+      "level": "B1",
+      "note": null
+    }
+  ]
+}

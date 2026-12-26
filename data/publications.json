@@ -1,0 +1,52 @@
+{
+  "entries": [
+    {
+      "id": "covid-cartoons-2026",
+      "type": "dissertation",
+      "status": "completed",
+      "status_label": "Doctoral dissertation",
+      "year": 2026,
+      "authors": "Huang, Xiaoyun",
+      "title": "Metaphors in COVID-19 Political Cartoons: A Critical Corpus Analysis of the U.S. and German Media Discourse",
+      "venue": "PhD dissertation, Technical University of Darmstadt",
+      "show_on_website": true,
+      "note": "Completed September 2026"
+    },
+    {
+      "id": "cheesy-pick-up-lines-2019",
+      "type": "journal-article",
+      "status": "published",
+      "status_label": "Journal article",
+      "year": 2019,
+      "authors": "Huang, Xiaoyun, & Liu, Wei",
+      "title": "A Contrastive Study on the Structuring Mechanism between English and Chinese ‘Cheesy Pick-up Lines’",
+      "venue": "Journal of Xi'an International Studies University",
+      "volume": "27",
+      "issue": "04",
+      "pages": "42–45+55",
+      "show_on_website": true
+    },
+    {
+      "id": "reframing-the-wolf-2026",
+      "type": "journal-article",
+      "status": "under-review",
+      "status_label": "Under review",
+      "year": 2026,
+      "authors": "Huang, Xiaoyun, & Hu, Siqi",
+      "title": "Reframing the Wolf: Multimodal Attitude Analysis of Human–Wolf Relations in <em>Return to the Wolves</em>",
+      "venue": "Society & Animals",
+      "show_on_website": false
+    },
+    {
+      "id": "anti-vaxxers-2026",
+      "type": "journal-article",
+      "status": "under-review",
+      "status_label": "Under review",
+      "year": 2026,
+      "authors": "Huang, Xiaoyun, & Liu, Wei",
+      "title": "Proximization and Distanciation in Othering Anti-Vaxxers: A Study of U.S. Newspaper Political Cartoons",
+      "venue": "Text & Talk",
+      "show_on_website": false
+    }
+  ]
+}

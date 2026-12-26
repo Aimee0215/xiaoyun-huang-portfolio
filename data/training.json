@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "id": "marsilius-academy-2025",
+      "title": "17th International Marsilius Academy: AI and Human Values",
+      "organizer": "University of Heidelberg",
+      "location": "Heidelberg, Germany",
+      "start": "2025-09",
+      "end": "2025-09",
+      "date_label": "September 2025",
+      "detail": "Interdisciplinary training in AI technology assessment, bias mitigation, and ethical framing in computational models."
+    },
+    {
+      "id": "corpus-digital-humanities-summer-school-2025",
+      "title": "Corpus and Digital Humanities Summer School",
+      "organizer": "Beijing Normal–Hong Kong Baptist University, University of Macau & Nanjing Normal University",
+      "location": "Online",
+      "start": "2025-07",
+      "end": "2025-08",
+      "date_label": "July – August 2025",
+      "detail": "Specialized track on NLP architectures, LLM fine-tuning (SFT), and agentic annotation."
+    },
+    {
+      "id": "google-nvidia-2024-2025",
+      "title": "Google Data Analytics Professional Certificate & NVIDIA Deep Learning Fundamentals",
+      "organizer": "Coursera & NVIDIA Deep Learning Institute",
+      "location": "Online",
+      "start": "2024-10",
+      "end": "2025-09",
+      "date_label": "October 2024 – September 2025",
+      "detail": "Comprehensive workflows in neural network optimization, transfer learning, and advanced SQL/R data modeling."
+    }
+  ]
+}

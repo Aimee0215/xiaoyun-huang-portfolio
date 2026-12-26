@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OG card — Xiaoyun Huang</title>
+<style>
+  @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 200 800; src: url("../assets/fonts/newsreader-latin-wght-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Newsreader"; font-style: italic; font-weight: 200 800; src: url("../assets/fonts/newsreader-latin-wght-italic.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; src: url("../assets/fonts/inter-latin-wght-normal.woff2") format("woff2"); }
+  @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 100 800; src: url("../assets/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2"); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative; isolation: isolate;
+    background: #f6f1e8; color: #1d1b18;
+    font-family: "Inter", sans-serif;
+  }
+  .dots {
+    position: absolute; inset: 0; z-index: -2;
+    background-image: radial-gradient(rgba(29,27,24,.17) 1.2px, transparent 1.4px);
+    background-size: 26px 26px;
+    -webkit-mask-image: radial-gradient(ellipse 60% 70% at 82% 30%, #000 0%, transparent 72%);
+    mask-image: radial-gradient(ellipse 60% 70% at 82% 30%, #000 0%, transparent 72%);
+  }
+  .blob {
+    position: absolute; z-index: -1; width: 620px; height: 620px; border-radius: 50%;
+    right: -170px; top: -220px;
+    background: radial-gradient(circle, #f1d8cd 0%, transparent 68%);
+  }
+  .frame { position: absolute; inset: 0; padding: 54px 64px 48px; display: flex; flex-direction: column; }
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .mark {
+    width: 52px; height: 52px; border-radius: 4px; background: #1d1b18; color: #f6f1e8;
+    display: grid; place-items: center;
+    font-family: "Newsreader", serif; font-weight: 600; font-size: 22px; letter-spacing: .01em;
+    position: relative;
+  }
+  .mark::after { content: ""; position: absolute; inset: 4px; border: 1px solid rgba(246,241,232,.36); border-radius: 2px; }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
+  .brand-name { font-family: "Newsreader", serif; font-size: 22px; font-weight: 550; }
+  .brand-sub { font-family: "JetBrains Mono", monospace; font-size: 10px; letter-spacing: .17em; text-transform: uppercase; color: #6b6459; margin-top: 4px; }
+  .top-meta { font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: .15em; text-transform: uppercase; color: #6b6459; }
+  .hero { margin-top: auto; padding-bottom: 26px; }
+  h1 {
+    font-family: "Newsreader", serif; font-weight: 450; font-size: 164px; line-height: .88;
+    letter-spacing: -.04em;
+  }
+  h1 em { font-style: italic; font-weight: 400; color: #b23a26; }
+  .tagline { margin-top: 30px; max-width: 760px; font-size: 24px; line-height: 1.45; color: #47423b; }
+  .rule { height: 1px; background: #c5b9a4; }
+  .bottom { margin-top: 24px; display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
+  .diss { font-family: "Newsreader", serif; font-size: 21px; line-height: 1.45; max-width: 640px; }
+  .diss .anno {
+    background: linear-gradient(180deg, transparent 60%, #f2d79f 60%, #f2d79f 96%, transparent 96%);
+    border-bottom: 1.5px solid #b23a26; padding: 0 2px;
+  }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; max-width: 360px; }
+  .tag { font-family: "JetBrains Mono", monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: #47423b; border: 1px solid #c5b9a4; border-radius: 999px; padding: 6px 12px; white-space: nowrap; }
+</style>
+</head>
+<body>
+  <div class="dots"></div><div class="blob"></div>
+  <div class="frame">
+    <div class="top">
+      <div class="brand">
+        <div class="mark">XH</div>
+        <div class="brand-text">
+          <span class="brand-name">Xiaoyun Huang</span>
+          <span class="brand-sub">Digital Linguistics · TU Darmstadt</span>
+        </div>
+      </div>
+      <div class="top-meta">PhD · 2026</div>
+    </div>
+    <div class="hero">
+      <h1>Xiaoyun <em>Huang</em></h1>
+      <p class="tagline">A digital linguist working on metaphor and discourse across language and image — combining corpus methods, multimodal annotation and LLM-assisted analysis.</p>
+    </div>
+    <div class="rule"></div>
+    <div class="bottom">
+      <p class="diss">Dissertation: <span class="anno">Metaphors in COVID-19 Political Cartoons</span> — A Critical Corpus Analysis of the U.S. and German Media Discourse</p>
+      <div class="tags">
+        <span class="tag">Corpus linguistics</span><span class="tag">Cognitive linguistics</span><span class="tag">Multimodal discourse</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

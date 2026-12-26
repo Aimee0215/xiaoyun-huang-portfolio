@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+.qa/
+.qa-*.html
+.build/
+.vscode/
+.idea/
+
+# Large thesis files stay outside the repo; the site links to an external share.
+downloads/xiaoyun-huang-dissertation.pdf

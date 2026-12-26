@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "id": "virus-as-source-domain",
+      "year": 2027,
+      "status": "accepted",
+      "type": "oral",
+      "title": "Virus as Source Domain: A Conceptual Blending Analysis of Metaphors in American Pandemic Political Cartoons",
+      "event": "13th International Conference on Multimodality",
+      "location": "Helsinki, Finland"
+    },
+    {
+      "id": "mirage-of-prosperity",
+      "year": 2027,
+      "status": "accepted",
+      "type": "oral",
+      "title": "The Mirage of Prosperity: A Multimodal Critical Discourse Analysis of ‘Beauty in the Time of Economic Upswings’ on Xiaohongshu",
+      "event": "2027 LCC (Language and Culture Center) Conference",
+      "location": "Kunshan, China"
+    },
+    {
+      "id": "evaluation-to-threat",
+      "year": 2027,
+      "status": "accepted",
+      "type": "oral",
+      "title": "From Evaluation to Threat Construction: Animal Metaphors in U.S. Political Cartoons",
+      "event": "Pop Cultural Linguistics: Researching and Theorizing Performed Language and Communication",
+      "location": "Lecce, Italy"
+    },
+    {
+      "id": "open-source-llms-german-parliament",
+      "year": 2026,
+      "status": "presented",
+      "type": "oral",
+      "title": "Exploring the Capability of Open-Source LLMs for Automated Annotation in German Parliamentary Debates: A Case Study of Proximization Strategies",
+      "event": "Corpus Linguistics in the AI Era Conference",
+      "location": "Giessen, Germany"
+    },
+    {
+      "id": "wolf-image-construction",
+      "year": 2026,
+      "status": "presented",
+      "type": "oral",
+      "title": "A Multimodal Attitude Analysis of Wolf Image Construction in the Eco-documentary <em>Return to the Wolves</em>",
+      "event": "34th European Systemic Functional Linguistics Conference (ESFLC34)",
+      "location": "Gothenburg, Sweden"
+    },
+    {
+      "id": "stigmatizing-discourse",
+      "year": 2025,
+      "status": "presented",
+      "type": "poster",
+      "title": "Metaphors in Stigmatizing Discourse: A Critical Analysis of U.S. Newspaper Political Cartoons",
+      "event": "Sprachwissenschaftliche Tagung für Promotionsstudierende (STaPs 22)",
+      "location": "Online, Germany"
+    }
+  ]
+}

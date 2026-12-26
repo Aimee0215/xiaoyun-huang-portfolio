@@ -1,0 +1,85 @@
+{
+  "entries": [
+    {
+      "id": "tu-darmstadt-research-associate",
+      "role": "Research Associate",
+      "organization": "Technical University of Darmstadt",
+      "location": "Darmstadt, Germany",
+      "start": "2024-07",
+      "end": "2026-03",
+      "highlights": [
+        {
+          "label": "Teaching",
+          "text": "Designed and delivered five seminars:",
+          "seminars": [
+            {
+              "title": "Cognitive Linguistics",
+              "hours": 24
+            },
+            {
+              "title": "Analyzing Metaphor and Metonymy",
+              "hours": 18
+            },
+            {
+              "title": "Discourse Studies",
+              "hours": 18
+            },
+            {
+              "title": "Multimodal Discourse",
+              "hours": 48
+            },
+            {
+              "title": "Comparative Discourse Analysis",
+              "hours": 24
+            }
+          ]
+        },
+        {
+          "label": "Mentorship",
+          "text": "Supervised master's students through independent research projects and corpus/discourse-analysis methodology design on news and social media.",
+          "seminars": []
+        },
+        {
+          "label": "Corpus and statistical work",
+          "text": "Designed annotation schemes and worked with corpus data in Python and R; applied descriptive and inferential statistics to annotated discourse data.",
+          "seminars": []
+        }
+      ]
+    },
+    {
+      "id": "linguistronics-translator",
+      "role": "Translator",
+      "organization": "Linguistronics Company",
+      "location": "Online",
+      "start": "2020-03",
+      "end": "2023-01",
+      "highlights": [
+        {
+          "label": null,
+          "text": "Multilingual academic and corporate translation/proofreading (Chinese–English, Chinese–French).",
+          "seminars": []
+        }
+      ]
+    },
+    {
+      "id": "bjtu-research-secretary",
+      "role": "Research Secretary (Student Assistant)",
+      "organization": "Beijing Jiaotong University",
+      "location": "Beijing, China",
+      "start": "2018-10",
+      "end": "2020-01",
+      "highlights": [
+        {
+          "label": null,
+          "text": "Managed scientific research documents and institutional databases.",
+          "seminars": []
+        },
+        {
+          "label": null,
+          "text": "Organized the declaration of scientific research projects and academic awards; coordinated academic projects and document workflows.",
+          "seminars": []
+        }
+      ]
+    }
+  ]
+}

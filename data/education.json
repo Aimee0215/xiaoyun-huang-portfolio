@@ -1,0 +1,43 @@
+{
+  "entries": [
+    {
+      "id": "phd",
+      "degree": "Ph.D. in Digital Linguistics",
+      "institution": "Technical University of Darmstadt",
+      "location": "Darmstadt, Germany",
+      "start": "2022-04",
+      "end": "2026-09",
+      "status": "completed",
+      "status_label": "Completed",
+      "focus": null,
+      "dissertation_id": "covid-cartoons-2026",
+      "note": "Completed September 2026"
+    },
+    {
+      "id": "ma",
+      "degree": "M.A. in Foreign Literature and Languages",
+      "institution": "Beijing Jiaotong University",
+      "location": "Beijing, China",
+      "start": "2018-09",
+      "end": "2021-06",
+      "status": "completed",
+      "status_label": null,
+      "focus": "Cognitive linguistics and second language acquisition",
+      "dissertation_id": null,
+      "note": null
+    },
+    {
+      "id": "ba",
+      "degree": "B.A. in Translation Studies",
+      "institution": "East China Jiaotong University",
+      "location": "Nanchang, China",
+      "start": "2014-09",
+      "end": "2018-06",
+      "status": "completed",
+      "status_label": null,
+      "focus": "Translation, English language studies, and cross-cultural communication",
+      "dissertation_id": null,
+      "note": null
+    }
+  ]
+}
